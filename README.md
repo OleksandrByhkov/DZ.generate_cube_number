@@ -1,0 +1,1 @@
+# DZ.generate_cube_number
